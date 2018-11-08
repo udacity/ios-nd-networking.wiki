@@ -39,7 +39,7 @@ And decode it using a `JSONDecoder`, passing in `Phone.self` as the type to pars
 do {
     let decoder = JSONDecoder()
     let phone = try decoder.decode(Phone.self, from: json)
-    print(phones)
+    print(phone)
 } catch {
     print(error)
 }
@@ -133,7 +133,7 @@ let json = """
 Modify the parsing line to be an array of whatever the objects are.	
 
 ```swift
-let phones = try decoder.decode([Phone].self, from: json)
+let phone = try decoder.decode([Phone].self, from: json)
 ```
 
 Any `Codable` type, including the basic types, means that an array of that type is also `Codable`!
