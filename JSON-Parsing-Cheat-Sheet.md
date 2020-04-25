@@ -55,7 +55,7 @@ struct Phone: Codable {
     let released: Int
 
     enum CodingKeys: String, CodingKey {
-        case model,
+        case model
         case releaseYear = "released"
     }
 }
